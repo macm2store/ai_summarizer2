@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "KeyPoint - AI Summarizer Extension",
+  "version": "1.0",
+  "description": "Summarize articles from selected URLs using RapidAPI",
+  "permissions": [
+    "contextMenus",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://article-extractor-and-summarizer.p.rapidapi.com/*"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
+
